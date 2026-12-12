@@ -1,12 +1,10 @@
 # 🎮 TicTacToe | Android Game
 
 <p align="center">
-  <img src="screenshots/gameplay.jpg" alt="TicTacToe Gameplay Screen" width="45%"/>
-  <img src="screenshots/result.jpg" alt="TicTacToe Result Screen" width="45%"/>
-</p>
-
-<p align="center">
-  <i>TicTacToe Android Application — Gameplay and Result</i>
+  <img src="https://img.shields.io/badge/Platform-Android-green?logo=android" alt="Android"/>
+  <img src="https://img.shields.io/badge/Language-Java-orange?logo=java" alt="Java"/>
+  <img src="https://img.shields.io/badge/IDE-Android%20Studio-3DDC84?logo=androidstudio" alt="Android Studio"/>
+  <img src="https://img.shields.io/badge/Build-Gradle-blue?logo=gradle" alt="Gradle"/>
 </p>
 
 <h3 align="center">A Classic Game. A Simple Android Experience.</h3>
