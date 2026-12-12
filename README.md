@@ -46,7 +46,6 @@ Here is a preview of the TicTacToe Android application.
   <img src="screenshots/gameplay.jpg" alt="TicTacToe Gameplay Screen" width="400"/>
   <img src="screenshots/result.jpg" alt="TicTacToe Result Screen" width="400"/>
 </p>
----
 
 ## ✨ Features
 
