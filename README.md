@@ -1,17 +1,9 @@
 # 🎮 TicTacToe | Android Game
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Platform-Android-green?logo=android](https://img.shields.io/badge/Platform-Android-green?logo=android)" />
-&#x20; \<img src="[https://img.shields.io/badge/Language-Java-orange?logo=java](https://img.shields.io/badge/Language-Java-orange?logo=java)" />
-&#x20; \<img src="[https://img.shields.io/badge/IDE-Android%20Studio-3DDC84?logo=androidstudio](https://img.shields.io/badge/IDE-Android%20Studio-3DDC84?logo=androidstudio)" />
-&#x20; \<img src="[https://img.shields.io/badge/Status-Active-success](https://img.shields.io/badge/Status-Active-success)" />
-\</p>
-
-\<h3 align="center">A Classic Game. A Simple Android Experience.\</h3>
-
-\<p align="center">
-&#x20; A Tic Tac Toe game built for Android, bringing the classic X and O experience to your mobile device.
-\</p>
+<p align="center">
+  <img src="screenshots/gameplay.jpg" width="250"/>
+  <img src="screenshots/result.jpg" width="250"/>
+</p>
 
 ---
 
