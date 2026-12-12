@@ -1,4 +1,4 @@
-## 🎮 TicTacToe | Android Game
+# 🎮 TicTacToe | Android Game
 
 <p align="center">
   <img src="https://img.shields.io/badge/Platform-Android-green?logo=android" alt="Android"/>
