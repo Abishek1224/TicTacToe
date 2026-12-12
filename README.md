@@ -36,11 +36,11 @@
 
 The game features a simple 3×3 grid where two players take turns placing X and O marks. The first player to align three marks horizontally, vertically, or diagonally wins the game.
 
-This project was developed to explore Android application development, Java programming, user interaction, and basic game logic.
+This project was developed to explore Android application development, Java programming, user interaction and basic game logic.
 
 ## 📸 Screenshots
 
-Here is a preview of the TicTacToe Android application.
+Here is a preview of the TicTacToe Android Game.
 
 <p align="center">
   <img src="screenshots/gameplay.jpg" alt="TicTacToe Gameplay Screen" width="400"/>
