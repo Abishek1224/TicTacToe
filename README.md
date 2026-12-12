@@ -1,61 +1,90 @@
 # 🎮 TicTacToe | Android Game
 
-## 📸 Screenshots
-
 <p align="center">
-  <img src="screenshots/gameplay.jpg" width="300" alt="TicTacToe Home Screen"/>
-  <img src="screenshots/result.jpg" width="300" alt="TicTacToe Gameplay Screen"/>
+  <img src="https://img.shields.io/badge/Platform-Android-green?logo=android" alt="Android"/>
+  <img src="https://img.shields.io/badge/Language-Java-orange?logo=java" alt="Java"/>
+  <img src="https://img.shields.io/badge/IDE-Android%20Studio-3DDC84?logo=androidstudio" alt="Android Studio"/>
+  <img src="https://img.shields.io/badge/Build-Gradle-blue?logo=gradle" alt="Gradle"/>
 </p>
 
+<h3 align="center">A Classic Game. A Simple Android Experience.</h3>
+
 <p align="center">
-  <i>Experience the classic Tic Tac Toe game on Android!</i>
+  A fun and interactive Tic Tac Toe game for Android, built using Java and Android Studio.
 </p>
+
+---
+
+## 📖 Table of Contents
+
+- [About The Project](#-about-the-project)
+- [Screenshots](#-screenshots)
+- [Features](#-features)
+- [Tech Stack](#-tech-stack)
+- [Getting Started](#-getting-started)
+- [Project Structure](#-project-structure)
+- [What I Learned](#-what-i-learned)
+- [Future Improvements](#-future-improvements)
+- [Contributing](#-contributing)
+- [Developer](#-developer)
 
 ---
 
 ## 📌 About The Project
 
-**TicTacToe** is an Android application based on the classic two-player Tic Tac Toe game.
+**TicTacToe** is a classic two-player Android game developed using Java and Android Studio.
 
-The game features a 3×3 grid where two players take turns placing X and O marks. The first player to align three marks horizontally, vertically, or diagonally wins the game.
+The game features a simple 3×3 grid where two players take turns placing X and O marks. The first player to align three marks horizontally, vertically, or diagonally wins the game.
 
-This project demonstrates Android application development and the implementation of basic game logic.
-
-## ✨ Features
-
-- 🎮 Classic 3×3 Tic Tac Toe gameplay
-- ❌ Two-player X and O gameplay
-- 🏆 Automatic winner detection
-- 🤝 Draw detection
-- 🔄 Game restart functionality
-- 📱 Android mobile application
-- 🎨 Simple and intuitive user interface
-
-## 🛠️ Tech Stack
-
-| Technology     | Purpose                         |
-| -------------- | ------------------------------- |
-| Java           | Application logic               |
-| Android Studio | Development environment         |
-| XML            | User interface layouts          |
-| Android SDK    | Android application development |
-| Gradle         | Project build system            |
+This project was developed to explore Android application development, Java programming, user interaction, and basic game logic.
 
 ## 📸 Screenshots
 
-\<p align="center">   \<i>Application screenshots coming soon!\</i> \</p>
+Here is a preview of the TicTacToe Android application.
 
-\<!-- Add your actual screenshots here.  \<p align="center">   \<img src="screenshots/home.png" width="250" />   \<img src="screenshots/gameplay.png" width="250" />   \<img src="screenshots/result.png" width="250" /> \</p> -->
+**🎮 Gameplay Screen**
+
+![TicTacToe Gameplay](screenshots/gameplay.jpg)
+
+**🏆 Game Result Screen**
+
+![TicTacToe Result](screenshots/result.jpg)
+
+---
+
+## ✨ Features
+
+- 🎮 Classic 3×3 Tic Tac Toe gameplay.
+- ❌ Two-player X and O game.
+- 🏆 Automatic winner detection.
+- 🤝 Draw detection.
+- 🔄 Restart game functionality.
+- 📱 Android mobile application.
+- 🎨 Simple and user-friendly interface.
+
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| ☕ Java | Application logic |
+| 🤖 Android Studio | Development environment |
+| 🎨 XML | User interface layouts |
+| 📱 Android SDK | Android application development |
+| ⚙️ Gradle | Project build system |
+
+---
 
 ## 🚀 Getting Started
 
-Follow these instructions to run the project locally.
+Follow these steps to download and run the project locally.
 
 ### Prerequisites
 
-- Android Studio
-- Android SDK
-- Compatible Android device or emulator
+Make sure you have:
+
+- Android Studio installed.
+- Android SDK configured.
+- An Android device or emulator.
 
 ### Installation
 
@@ -65,25 +94,27 @@ Follow these instructions to run the project locally.
 git clone https://github.com/Abishek1224/TicTacToe.git
 ```
 
-**2. Open in Android Studio**
+**2. Open the project**
 
 Open Android Studio and select:
 
 `File → Open → TicTacToe`
 
-**3. Sync the project**
+**3. Sync Gradle**
 
-Allow Gradle to sync and download the required dependencies.
+Allow Android Studio to sync the project and download the required dependencies.
 
 **4. Run the application**
 
 - Connect an Android device or launch an emulator.
-- Select the application run configuration.
+- Select the TicTacToe run configuration.
 - Click the Run ▶ button.
 
-Enjoy playing TicTacToe!
+That's it! Enjoy playing TicTacToe. 🎉
 
-## 📁 Project Structure
+---
+
+## 📂 Project Structure
 
 ```text
 TicTacToe/
@@ -92,7 +123,14 @@ TicTacToe/
 │   └── src/
 │       └── main/
 │           ├── java/
+│           │   └── com/abishek/tictactoe/
+│           │       └── MainActivity.java
+│           │
 │           ├── res/
+│           │   ├── layout/
+│           │   ├── drawable/
+│           │   └── values/
+│           │
 │           └── AndroidManifest.xml
 │
 ├── gradle/
@@ -103,20 +141,20 @@ TicTacToe/
 
 ## 🧠 What I Learned
 
-Through this project, I explored:
+While developing this project, I gained experience with:
 
+- Java programming and problem-solving.
 - Android application development.
-- Java programming and logic building.
-- Handling user interactions.
-- Designing Android user interfaces.
+- Creating user interfaces using XML.
+- Handling button clicks and user interactions.
 - Implementing game-winning conditions.
-- Managing application state.
+- Managing game state and restart functionality.
 
 ## 🔮 Future Improvements
 
-Some ideas for future versions:
+I plan to explore additional features in future versions:
 
-- 🤖 Single-player mode with AI opponent.
+- 🤖 Single-player mode with an AI opponent.
 - 🎨 Multiple themes and board designs.
 - 📊 Score tracking system.
 - 🔊 Sound effects and animations.
@@ -124,31 +162,30 @@ Some ideas for future versions:
 
 ## 🤝 Contributing
 
-Contributions are welcome!
+Contributions, suggestions, and improvements are always welcome!
 
-If you have ideas to improve this project:
+If you would like to contribute:
 
-1. Fork the repository.
-2. Create a feature branch.
+1. Fork this repository.
+2. Create a new feature branch.
 3. Make your changes.
 4. Commit your changes.
-5. Push to your branch.
+5. Push your branch.
 6. Open a Pull Request.
 
 ## 👨‍💻 Developer
 
 **Abishek**
 
-GitHub: [@Abishek1224](https://github.com/Abishek1224)
-
-Project: [TicTacToe](https://github.com/Abishek1224/TicTacToe)
+- GitHub: [@Abishek1224](https://github.com/Abishek1224)
+- Project Repository: [TicTacToe](https://github.com/Abishek1224/TicTacToe)
 
 ---
 
-\<p align="center">
-&#x20; ⭐ If you like this project, consider giving it a star!
-\</p>
+<p align="center">
+  ⭐ If you like this project, please consider giving it a star!
+</p>
 
-\<p align="center">
-&#x20; \<b>Built with ❤️ using Android Studio\</b>
-\</p>
+<p align="center">
+  Made with ❤️ using Java and Android Studio.
+</p>
