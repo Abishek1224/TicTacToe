@@ -63,7 +63,7 @@ Want to play TicTacToe on your Android device?
 
 ### ⬇️ Download APK
 
-[**Download TicTacToe APK**](app/src/main/app-debug.apk)
+[**Download TicTacToe APK**](app/src/main)
 
 ### Installation Instructions
 
