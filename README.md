@@ -1,8 +1,14 @@
 # 🎮 TicTacToe | Android Game
 
+## 📸 Screenshots
+
 <p align="center">
-  <img src="screenshots/gameplay.jpg" width="250"/>
-  <img src="screenshots/result.jpg" width="250"/>
+  <img src="screenshots/home.png" width="300" alt="TicTacToe Home Screen"/>
+  <img src="screenshots/gameplay.png" width="300" alt="TicTacToe Gameplay Screen"/>
+</p>
+
+<p align="center">
+  <i>Experience the classic Tic Tac Toe game on Android!</i>
 </p>
 
 ---
