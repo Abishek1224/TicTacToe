@@ -42,14 +42,10 @@ This project was developed to explore Android application development, Java prog
 
 Here is a preview of the TicTacToe Android application.
 
-**🎮 Gameplay Screen**
-
-![TicTacToe Gameplay](screenshots/gameplay.jpg)
-
-**🏆 Game Result Screen**
-
-![TicTacToe Result](screenshots/result.jpg)
-
+<p align="center">
+  <img src="screenshots/gameplay.jpg" alt="TicTacToe Gameplay Screen" width="400"/>
+  <img src="screenshots/result.jpg" alt="TicTacToe Result Screen" width="400"/>
+</p>
 ---
 
 ## ✨ Features
