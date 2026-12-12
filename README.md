@@ -61,17 +61,20 @@ Here is a preview of the TicTacToe Android Game.
 
 Want to play TicTacToe on your Android device?
 
-**[⬇️ Download TicTacToe APK](Game/app.apk)**
+### ⬇️ Download APK
+
+[**Download TicTacToe APK**](app/src/main/app-debug.apk)
 
 ### Installation Instructions
 
-1. Download the APK file to your Android device.
-2. Open the downloaded APK.
-3. If prompted, allow your browser or file manager to install unknown apps.
-4. Tap **Install**.
-5. Open TicTacToe and enjoy playing! 🎮
+1. Click the download link above.
+2. Download the APK file to your Android device.
+3. Open the downloaded APK.
+4. If prompted, allow installation from unknown apps.
+5. Tap **Install**.
+6. Open TicTacToe and enjoy playing! 🎮
 
-> Note: This is an Android application. It cannot be installed directly on iOS devices.
+> Note: This application is currently available for Android devices only.
 
 ## 🛠️ Tech Stack
 
