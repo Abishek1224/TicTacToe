@@ -3,8 +3,8 @@
 ## 📸 Screenshots
 
 <p align="center">
-  <img src="screenshots/home.jpg" width="300" alt="TicTacToe Home Screen"/>
-  <img src="screenshots/gameplay.jpg" width="300" alt="TicTacToe Gameplay Screen"/>
+  <img src="screenshots/gameplay.jpg" width="300" alt="TicTacToe Home Screen"/>
+  <img src="screenshots/result.jpg" width="300" alt="TicTacToe Gameplay Screen"/>
 </p>
 
 <p align="center">
